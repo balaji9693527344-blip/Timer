@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Quiet Hours — An Audiobook by Jordan Hale</title>
+  <meta name="description" content="A captivating audiobook narrated by the author. Listen to a sample and buy your copy today." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-mark">JH</span>
+        <span class="brand-text">Jordan Hale</span>
+      </a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#sample">Listen</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a href="#buy" class="btn btn-primary btn-sm">Buy Now</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">New release · 8 hr 42 min · Unabridged</p>
+          <h1>The Quiet Hours</h1>
+          <p class="byline">Written and narrated by <strong>Jordan Hale</strong></p>
+          <p class="lede">A spellbinding journey through memory, silence, and the moments between heartbeats. Recorded in studio. Yours forever.</p>
+          <div class="cta-row">
+            <a href="#buy" class="btn btn-primary">Buy for $19.99</a>
+            <a href="#sample" class="btn btn-ghost">▶ Play Sample</a>
+          </div>
+          <ul class="trust">
+            <li>★★★★★ <span>4.9 from 1,200+ listeners</span></li>
+            <li>Instant download · MP3 &amp; M4B</li>
+          </ul>
+        </div>
+        <div class="hero-art">
+          <div class="cover" aria-label="Book cover for The Quiet Hours">
+            <div class="cover-inner">
+              <span class="cover-eyebrow">A Novel</span>
+              <span class="cover-title">The<br/>Quiet<br/>Hours</span>
+              <span class="cover-author">Jordan Hale</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container two-col">
+        <div>
+          <h2>About the book</h2>
+          <p>When Iris returns to the lighthouse where she grew up, she finds a stranger living in the keeper's quarters and a journal she doesn't remember writing. <em>The Quiet Hours</em> is a story about the things we leave behind and the ones that find us again.</p>
+          <p>Across nine luminous chapters, Jordan Hale guides listeners through a world that hums just below the surface of the everyday — intimate, atmospheric, and impossible to put down.</p>
+        </div>
+        <ul class="specs">
+          <li><span>Length</span><strong>8h 42m</strong></li>
+          <li><span>Narrator</span><strong>Jordan Hale</strong></li>
+          <li><span>Format</span><strong>MP3, M4B</strong></li>
+          <li><span>Language</span><strong>English</strong></li>
+          <li><span>Released</span><strong>April 2026</strong></li>
+          <li><span>Chapters</span><strong>9</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="sample" class="section section-alt">
+      <div class="container">
+        <h2>Listen to a sample</h2>
+        <p class="muted">The first six minutes of Chapter One — on the house.</p>
+        <div class="player">
+          <audio id="sample-audio" preload="metadata">
+            <source src="sample.mp3" type="audio/mpeg" />
+            Your browser doesn't support the audio element.
+          </audio>
+          <button id="play-btn" class="play-btn" aria-label="Play sample">
+            <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+          </button>
+          <div class="player-meta">
+            <div class="track-title">The Quiet Hours — Chapter 1 (Sample)</div>
+            <div class="progress" id="progress">
+              <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <div class="track-time">
+              <span id="current-time">0:00</span>
+              <span id="duration">6:00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="buy" class="section">
+      <div class="container">
+        <h2 class="center">Choose your edition</h2>
+        <div class="pricing">
+          <article class="plan">
+            <h3>Audiobook</h3>
+            <p class="price">$19.99</p>
+            <ul>
+              <li>Full unabridged recording</li>
+              <li>Instant MP3 &amp; M4B download</li>
+              <li>Yours forever — no subscription</li>
+              <li>DRM-free</li>
+            </ul>
+            <a href="#checkout" class="btn btn-primary block">Buy Audiobook</a>
+          </article>
+          <article class="plan featured">
+            <span class="badge">Best value</span>
+            <h3>Audio + eBook Bundle</h3>
+            <p class="price">$24.99</p>
+            <ul>
+              <li>Everything in Audiobook</li>
+              <li>EPUB &amp; PDF eBook</li>
+              <li>Bonus chapter &amp; author notes</li>
+              <li>Signed digital bookplate</li>
+            </ul>
+            <a href="#checkout" class="btn btn-primary block">Buy Bundle</a>
+          </article>
+          <article class="plan">
+            <h3>Collector's Set</h3>
+            <p class="price">$49.99</p>
+            <ul>
+              <li>Everything in Bundle</li>
+              <li>Signed paperback (shipped)</li>
+              <li>Behind-the-scenes audio</li>
+              <li>30-min Q&amp;A recording</li>
+            </ul>
+            <a href="#checkout" class="btn btn-ghost block">Buy Collector's Set</a>
+          </article>
+        </div>
+        <p class="center muted small">Secure checkout powered by Stripe · 30-day money-back guarantee</p>
+      </div>
+    </section>
+
+    <section id="reviews" class="section section-alt">
+      <div class="container">
+        <h2 class="center">What listeners are saying</h2>
+        <div class="reviews">
+          <blockquote>
+            <p>"Hale's voice carries you somewhere you didn't know you needed to go. I listened to the whole thing in one sitting."</p>
+            <cite>— Maya R.</cite>
+          </blockquote>
+          <blockquote>
+            <p>"A masterclass in atmosphere. The narration is so intimate it feels like a secret being told just to you."</p>
+            <cite>— The Listening Post</cite>
+          </blockquote>
+          <blockquote>
+            <p>"Beautifully written, beautifully read. I've already pre-ordered the next one."</p>
+            <cite>— Devon K.</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container faq-wrap">
+        <h2>Frequently asked questions</h2>
+        <details>
+          <summary>What format will I receive?</summary>
+          <p>You'll get high-quality MP3 files (one per chapter) and a single M4B audiobook file with chapter markers. Both are DRM-free.</p>
+        </details>
+        <details>
+          <summary>How do I download after purchase?</summary>
+          <p>You'll receive an email with a secure download link immediately after checkout. The link stays active so you can re-download any time.</p>
+        </details>
+        <details>
+          <summary>Can I listen on my phone?</summary>
+          <p>Yes — the M4B works in Apple Books and most podcast apps. MP3 files play in any audio app.</p>
+        </details>
+        <details>
+          <summary>Do you offer refunds?</summary>
+          <p>Absolutely. If you're not satisfied within 30 days, email <a href="mailto:hello@jordanhale.example">hello@jordanhale.example</a> for a full refund — no questions asked.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section newsletter-section">
+      <div class="container newsletter">
+        <h2>Get the next chapter first</h2>
+        <p>Join the mailing list for early access, bonus stories, and a free short.</p>
+        <form id="newsletter-form" class="newsletter-form">
+          <input type="email" name="email" placeholder="you@example.com" required aria-label="Email address" />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <p class="form-msg" id="form-msg" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Jordan Hale. All rights reserved.</p>
+      <nav class="footer-nav">
+        <a href="#">Terms</a>
+        <a href="#">Privacy</a>
+        <a href="mailto:hello@jordanhale.example">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
